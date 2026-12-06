@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "automine",
+  "version": "${version}",
+  "name": "AutoMine",
+  "description": "Chat komutlariyla otomatik blok kirma, insa ve ciftlik.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.automine.AutoMineMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
